@@ -1,6 +1,9 @@
 Welcome to the USB_to_CAN wiki!
 
 ### Description
+
+
+### Hardware
 The USB to CAN bus analyzer software, CAN-X, uses a couple hardware devices.
 * ST [STM32F4-Discovery](https://www.st.com/en/evaluation-tools/stm32f4discovery.html) kit
 * Mikro Elektronika [STM32F4-Discovery Shield](https://www.mikroe.com/stm32f4-discovery-click-shield).
