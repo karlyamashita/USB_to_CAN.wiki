@@ -1,0 +1,5 @@
+### STM32F4-Discovery kit
+![STM32F4-Discovery Kit](https://www.st.com/bin/ecommerce/api/image.PF252419.en.feature-description-include-personalized-no-cpn-medium.jpg)
+
+### Mikro Electronica STM32F4-Discovery Shield
+![Mikro STM32F4-Discovery Shield](https://cdn1-shop.mikroe.com/img/product/stm32f4-discovery-click-shield/stm32f4-discovery-click-shield-large_default-12x.jpg)
