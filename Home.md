@@ -17,3 +17,9 @@ I used Seg1=11 and Seg2=2 throughout all the baud rates. I only change the presc
 You'll need to pull the common libraries from here https://github.com/karlyamashita/common_libraries. 
 
 These libraries are common for many of my past projects. Instead of copying them from one project to another I just link to them in Keil or in STM32-IDE (Formally Atollic True Studio). You'll have to show STM32-IDE where the commom_libraries folder is. 
+
+Path to header files
+![path to include files](https://i.imgur.com/ItnTrug.jpg)
+
+Link to source files folder
+![source files location](https://i.imgur.com/wOE1Rko.jpg)
