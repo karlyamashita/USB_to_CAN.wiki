@@ -23,3 +23,6 @@ Add path to CommonLibraries folder
 
 Link Folder to CommonLibraries folder
 ![source files location](https://i.imgur.com/wOE1Rko.jpg)
+
+I've already linked to the CommonLibraries folder as indicated
+![CommonLibraries linked](https://i.imgur.com/IaRFKxC.jpg)
