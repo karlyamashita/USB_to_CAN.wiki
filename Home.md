@@ -18,8 +18,8 @@ You'll need to pull the common libraries from here https://github.com/karlyamash
 
 These libraries are common for many of my past projects. Instead of copying them from one project to another I just link to them in Keil or in STM32-IDE (Formally Atollic True Studio). You'll have to show STM32-IDE where the commom_libraries folder is. 
 
-Add path to header files
+Add path to Common_Libraries folder
 ![path to include files](https://i.imgur.com/ItnTrug.jpg)
 
-Link Folder to source files folder
+Link Folder to Common_Libraries folder
 ![source files location](https://i.imgur.com/wOE1Rko.jpg)
