@@ -21,5 +21,5 @@ These libraries are common for many of my past projects. Instead of copying them
 Add path to header files
 ![path to include files](https://i.imgur.com/ItnTrug.jpg)
 
-Add Link to source files folder
+Link Folder to source files folder
 ![source files location](https://i.imgur.com/wOE1Rko.jpg)
